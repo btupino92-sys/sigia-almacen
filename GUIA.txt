@@ -1,0 +1,14 @@
+SIGIA 3 — Inventario personal
+
+INSTALACIÓN PARA UN NUEVO PROPIETARIO
+1. Crear una hoja en https://sheets.google.com con nombre SIGIA.
+2. Extensiones > Apps Script. Pegar Code.gs y guardar.
+3. Seleccionar instalar y ejecutar. Autorizar. Copiar la clave del registro de ejecución.
+4. Implementar > Nueva implementación > Aplicación web. Ejecutar como Yo; acceso Cualquier persona (solo para este piloto protegido por clave). Copiar URL /exec.
+5. Crear repositorio propio en GitHub, subir index.html, style.css, app.js, GUIA.txt y Code.gs. No subir datos ni claves. Settings > Pages > main / root.
+6. Abrir la página publicada, ir a Configuración, introducir URL y clave. Guardar y conectar. Recordar solo en equipo privado.
+7. Crear categorías, ubicaciones, cajas y productos. Generar etiquetas y buscar.
+
+ACTUALIZACIÓN: conservar la hoja y backend de SIGIA 2 si ya funciona. Reemplazar archivos web y subir GUIA.txt y Code.gs para descarga.
+SEGURIDAD: la clave recordada se guarda en localStorage y puede ser leída por scripts del sitio o usuarios con acceso al navegador. Desvincular elimina la copia local. No compartir el navegador ni la clave. Si la clave anterior apareció en la URL, renovar TOKEN en Configuración del proyecto Apps Script > Propiedades de secuencia de comandos con una clave aleatoria larga; usar la nueva clave. No publicar datos reales.
+La cámara requiere navegador compatible con BarcodeDetector y HTTPS. Prueba conexión, impresión y escaneo antes de entregar.
